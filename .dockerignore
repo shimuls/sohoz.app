@@ -1,0 +1,14 @@
+.git
+.env
+**/.next
+**/node_modules
+**/__pycache__
+**/.pytest_cache
+**/*.pyc
+**/.venv
+**/venv
+**/coverage
+**/.turbo
+README.md
+docs
+agent-transcripts

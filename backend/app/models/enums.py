@@ -1,0 +1,105 @@
+from enum import StrEnum
+
+
+class AccountStatus(StrEnum):
+    PENDING_VERIFICATION = "PENDING_VERIFICATION"
+    ACTIVE = "ACTIVE"
+    SUSPENDED = "SUSPENDED"
+    CLOSED = "CLOSED"
+
+
+class RoleCode(StrEnum):
+    BUYER = "BUYER"
+    INDIVIDUAL_SELLER = "INDIVIDUAL_SELLER"
+    BUSINESS_SELLER = "BUSINESS_SELLER"
+    CUSTOMER_SUPPORT = "CUSTOMER_SUPPORT"
+    CATALOGUE_MANAGER = "CATALOGUE_MANAGER"
+    COMPLIANCE_OPERATOR = "COMPLIANCE_OPERATOR"
+    FINANCE_OPERATOR = "FINANCE_OPERATOR"
+    ADMIN = "ADMIN"
+    SUPER_ADMIN = "SUPER_ADMIN"
+
+
+class OtpChannel(StrEnum):
+    EMAIL = "EMAIL"
+    MOBILE = "MOBILE"
+
+
+class OtpPurpose(StrEnum):
+    REGISTER = "REGISTER"
+    LOGIN = "LOGIN"
+    PASSWORD_RESET = "PASSWORD_RESET"
+
+
+class SellerType(StrEnum):
+    INDIVIDUAL = "INDIVIDUAL"
+    BUSINESS = "BUSINESS"
+
+
+class SellerProfileStatus(StrEnum):
+    DRAFT = "DRAFT"
+    PENDING = "PENDING"
+    APPROVED = "APPROVED"
+    REJECTED = "REJECTED"
+    SUSPENDED = "SUSPENDED"
+
+
+class ApplicationStatus(StrEnum):
+    PENDING = "PENDING"
+    UNDER_REVIEW = "UNDER_REVIEW"
+    APPROVED = "APPROVED"
+    REJECTED = "REJECTED"
+    SUSPENDED = "SUSPENDED"
+
+
+class StoreStatus(StrEnum):
+    DRAFT = "DRAFT"
+    ACTIVE = "ACTIVE"
+    SUSPENDED = "SUSPENDED"
+
+
+class PaymentAccountStatus(StrEnum):
+    PENDING = "PENDING"
+    ACTIVE = "ACTIVE"
+    INACTIVE = "INACTIVE"
+    SANDBOX = "SANDBOX"
+
+
+class ListingStatus(StrEnum):
+    DRAFT = "DRAFT"
+    SUBMITTED = "SUBMITTED"
+    UNDER_MODERATION = "UNDER_MODERATION"
+    REJECTED = "REJECTED"
+    PUBLISHED = "PUBLISHED"
+    PAUSED = "PAUSED"
+    SOLD_OUT = "SOLD_OUT"
+    EXPIRED = "EXPIRED"
+    ARCHIVED = "ARCHIVED"
+
+
+class ConditionType(StrEnum):
+    NEW = "NEW"
+    USED = "USED"
+
+
+class ConditionGrade(StrEnum):
+    LIKE_NEW = "LIKE_NEW"
+    EXCELLENT = "EXCELLENT"
+    GOOD = "GOOD"
+    FAIR = "FAIR"
+    FOR_PARTS_OR_REPAIR = "FOR_PARTS_OR_REPAIR"
+
+
+class AttributeDataType(StrEnum):
+    TEXT = "TEXT"
+    NUMBER = "NUMBER"
+    BOOLEAN = "BOOLEAN"
+    ENUM = "ENUM"
+
+
+class InventoryMovementType(StrEnum):
+    INITIAL = "INITIAL"
+    ADJUST = "ADJUST"
+    RESERVE = "RESERVE"
+    RELEASE = "RELEASE"
+    SALE = "SALE"
